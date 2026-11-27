@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema CineClube</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cinema CineClube</h1>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#destaque">Filmes em Cartaz</a></li>
+                <li><a href="#ingresso">Comprar Ingresso</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção 1 — Mostra de Filmes -->
+        <section id="destaque" class="cartao">
+            <h2>Mostra de Filmes Clássicos</h2>
+
+            <div class="galeria-filmes">
+                <img src="https://thumb.wikimedia.org/wikipedia/pt/thumb/3/3a/Interstellar_Filme.png/250px-Interstellar_Filme.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" 
+                     alt="Pôster oficial do filme Interstellar, mostrando um astronauta caminhando em um planeta gelado sob um céu nublado.">
+                
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSIokyKuFFJkRRpaPa58ArrVbXQCP4PFjXXSbzJAN9kA&s=10" 
+                     alt="Pôster oficial do filme Coringa, exibindo o personagem com maquiagem de palhaço olhando para cima em um fundo escuro.">
+                
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0R95JhN9493nasoiDMXpc-0oya3yUyyE4rPrn6bJ9niOJzw3zIWh_U64&s=10" 
+                     alt="Pôster oficial da animação Soul, mostrando o pianista Joe Gardner acompanhado de uma pequena alma azulada.">
+            </div>
+
+            <p><strong>Em cartaz: Interstellar (Ficção) | Coringa (Drama) | Soul (Animação)</strong></p>
+        </section>
+
+        <hr>
+
+        <!-- Seção 2 — Compra de Ingresso -->
+        <section id="ingresso" class="cartao">
+            <h2>Compra de Ingresso</h2>
+
+            <form action="#" method="post">
+                <div class="campo">
+                    <label for="nome">Nome do Cliente:</label>
+                    <input type="text" id="nome" name="nome" minlength="3" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail do Cliente:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <fieldset>
+                    <legend>Escolha o filme:</legend>
+                    
+                    <div class="campo">
+                        <label for="titulo-filme">Título do Filme:</label>
+                        <input type="text" id="titulo-filme" name="titulo_filme" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="genero-filme">Gênero:</label>
+                        <input type="text" id="genero-filme" name="genero_filme" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tipo de Ingresso:</legend>
+                    
+                    <div class="opcao-radio">
+                        <input type="radio" id="inteira" name="tipo_ingresso" value="inteira" required>
+                        <label for="inteira">Ingresso Inteira</label>
+                    </div>
+
+                    <div class="opcao-radio">
+                        <input type="radio" id="meia" name="tipo_ingresso" value="meia">
+                        <label for="meia">Ingresso Meia-Entrada</label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Comprar Ingresso</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Cinema CineClube - Desde 1998</p>
+    </footer>
+
+</body>
+</html>
